@@ -4,27 +4,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Santiago Montiu | CPTO for Scale-ups | Product, Technology & AI Execution</title>
+  <title>Santiago Montiu | Business, Product, Technology &amp; AI</title>
   <meta name="description"
-    content="CPTO for scale-ups scaling product strategy, technology platforms, and AI-driven execution for growth-stage companies." />
+    content="Santiago Montiu is an AI-native business and technology leader helping organizations rethink products, technology and how they operate in an AI-driven world." />
   <meta name="author" content="Santiago Montiu Torguet">
   <meta name="robots" content="index, follow">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Santiago Montiu">
-  <meta property="og:title" content="Santiago Montiu | CPTO for Scale-ups | Product, Technology & AI Execution">
-  <meta property="og:description" content="CPTO for scale-ups scaling product strategy, technology platforms, and AI-driven execution for growth-stage companies." />
+  <meta property="og:title" content="Santiago Montiu | Business, Product, Technology &amp; AI">
+  <meta property="og:description" content="Santiago Montiu is an AI-native business and technology leader helping organizations rethink products, technology and how they operate in an AI-driven world." />
   <meta property="og:url" content="https://montiu.com">
   <meta property="og:image" content="https://montiu.com/img/santiago.montiu.torguet.jpg">
-  <meta property="og:image:alt" content="Portrait of Santiago Montiu, CPTO for scale-ups">
+  <meta property="og:image:alt" content="Portrait of Santiago Montiu, business and technology leader">
   <meta property="og:locale" content="en_US">
   <meta property="profile:first_name" content="Santiago">
   <meta property="profile:last_name" content="Montiu Torguet">
   <meta property="profile:username" content="montiu">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Santiago Montiu | CPTO for Scale-ups | Product, Technology & AI Execution">
-  <meta name="twitter:description" content="CPTO for scale-ups scaling product strategy, technology platforms, and AI-driven execution for growth-stage companies.">
+  <meta name="twitter:title" content="Santiago Montiu | Business, Product, Technology &amp; AI">
+  <meta name="twitter:description" content="Santiago Montiu is an AI-native business and technology leader helping organizations rethink products, technology and how they operate in an AI-driven world.">
   <meta name="twitter:image" content="https://montiu.com/img/santiago.montiu.torguet.jpg">
-  <meta name="twitter:image:alt" content="Portrait of Santiago Montiu, CPTO for scale-ups">
+  <meta name="twitter:image:alt" content="Portrait of Santiago Montiu, business and technology leader">
   <meta name="theme-color" content="#1e40af">
   <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
@@ -41,14 +41,18 @@
     "name": "Santiago Montiu",
     "url": "https://montiu.com",
     "jobTitle": "CPTO",
-    "description": "CPTO for scale-ups scaling product strategy, technology platforms, and AI-driven execution for growth-stage companies.",
+    "description": "AI-native business and technology leader helping organizations rethink products, technology and how they operate in an AI-driven world.",
     "sameAs": [
       "https://linkedin.com/in/montiu"
     ],
     "knowsAbout": [
-      "Product Strategy",
+      "Business Strategy",
+      "Product Innovation",
+      "AI-Native Engineering",
+      "Intelligent Products",
       "Technology Platforms",
-      "AI Execution",
+      "Organizational Transformation",
+      "Responsible AI",
       "Distributed Systems",
       "Engineering Leadership"
     ],
@@ -144,14 +148,11 @@
     }
 
     h1 {
-      font-size: 52px;
+      font-size: clamp(48px, 7vw, 76px);
       font-weight: 600;
       margin: 0 0 16px 0;
-      letter-spacing: -0.02em;
-    }
-
-    .mobile-h1 {
-      display: none;
+      letter-spacing: -0.05em;
+      line-height: 1.05;
     }
 
     h2 {
@@ -203,18 +204,38 @@
     .hero {
       display: flex;
       align-items: center;
+      min-height: 56vh;
+      padding: 72px 0;
+    }
+
+    .hero__content {
+      max-width: 900px;
+    }
+
+    .eyebrow {
+      margin: 0 0 16px;
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .hero-domain {
+      margin: 0 0 20px;
+      color: var(--text-secondary);
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
     }
 
     .hero p.lead {
-      font-size: 22px;
+      max-width: 800px;
+      font-size: 25px;
       color: var(--text-primary);
-      margin-top: 8px;
-    }
-
-    .p-job-title {
-      font-size: 22px;
-      color: var(--text-primary);
-      margin: 16px 0 8px 0;
+      line-height: 1.45;
+      margin: 0 0 12px;
     }
 
     .u-hidden {
@@ -225,6 +246,30 @@
     .summary {
       border-left: 3px solid var(--border-subtle);
       padding-left: 24px;
+      max-width: 900px;
+    }
+
+    .perspective {
+      background: var(--bg-subtle);
+      border-radius: 24px;
+      padding: 48px;
+    }
+
+    .perspective-quote {
+      max-width: 920px;
+      border-left: 3px solid var(--accent);
+      margin: 28px 0;
+      padding-left: 24px;
+      color: var(--text-primary);
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 600;
+      letter-spacing: -0.035em;
+      line-height: 1.25;
+    }
+
+    .perspective > p:last-child {
+      max-width: 850px;
+      margin-bottom: 0;
     }
 
     /* Impact cards */
@@ -268,6 +313,10 @@
     }
 
     .primary-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
       position: sticky;
       top: 0;
       z-index: 50;
@@ -275,6 +324,17 @@
       border-bottom: 1px solid var(--border-subtle);
       margin-bottom: 20px;
       padding: 12px 0;
+    }
+
+    .nav-brand {
+      color: var(--text-primary);
+      font-size: 16px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .nav-brand:hover {
+      text-decoration: none;
     }
 
     .nav-toggle {
@@ -285,7 +345,7 @@
       margin-right: 24px;
       cursor: pointer;
       align-items: center;
-      justify-content: center;
+      justify-content: flex-end;
     }
 
     .nav-toggle:focus-visible {
@@ -305,6 +365,7 @@
 
     .nav-panel {
       display: block;
+      margin-left: auto;
     }
 
     .nav-list {
@@ -360,6 +421,32 @@
       background: var(--bg-subtle);
       border-radius: 24px;
       padding: 48px;
+    }
+
+    .ai-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 32px;
+    }
+
+    .ai-card {
+      padding: 28px;
+    }
+
+    .ai-card h3 {
+      margin-top: 0;
+    }
+
+    .ai-card p,
+    .ai-card ul {
+      font-size: 16px;
+    }
+
+    .ai-card ul {
+      margin-bottom: 0;
+      padding-left: 20px;
+      color: var(--text-secondary);
     }
 
     /* Security, Compliance & Responsible AI */
@@ -455,29 +542,30 @@
     /* Responsive */
     @media (max-width: 768px) {
       .primary-nav {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
         padding: 6px 0;
       }
 
-      h1 {
-        display: none;
-      }
-
-      .mobile-h1 {
-        white-space: nowrap;
-        font-size: 30px;
-        text-align: left;
-        margin: 0;
-        padding: 0;
-        display: block;
+      .nav-brand {
+        font-size: 15px;
       }
 
       .nav-toggle {
         display: inline-flex;
         flex-direction: column;
         margin-right: 0;
+      }
+
+      h1 {
+        font-size: clamp(44px, 11vw, 60px);
+      }
+
+      .hero {
+        min-height: 0;
+        padding: 56px 0 44px;
+      }
+
+      .hero p.lead {
+        font-size: 21px;
       }
 
       .nav-panel {
@@ -545,10 +633,6 @@
         grid-column: auto;
       }
 
-      h1 {
-        font-size: 40px;
-      }
-
       section {
         padding: 20px 0;
       }
@@ -561,12 +645,25 @@
         padding: 32px 24px;
       }
 
+      .perspective,
+      .ai {
+        padding: 32px 24px;
+      }
+
+      .ai-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
       .governance-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
 
     @media (max-width: 520px) {
+      .ai-grid {
+        grid-template-columns: 1fr;
+      }
+
       .governance-grid {
         grid-template-columns: 1fr;
       }
@@ -585,7 +682,7 @@
 
   <main id="main-content" class="container">
     <nav class="primary-nav" aria-label="Primary site navigation">
-      <h1 class="mobile-h1">Santiago Montiu</h1>
+      <a class="nav-brand" href="#home">Santiago Montiu</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open navigation menu">
         <span class="nav-toggle__bar"></span>
         <span class="nav-toggle__bar"></span>
@@ -593,10 +690,10 @@
       </button>
       <div class="nav-panel" id="nav-menu" role="dialog" aria-modal="true" aria-hidden="true" tabindex="-1">
         <ul class="nav-list">
-          <li><a href="#angel">Business Angel</a></li>
-          <li><a href="#cto-coaching">Coaching</a></li>
+          <li><a href="#perspective">Perspective</a></li>
+          <li><a href="#ai-section">AI</a></li>
+          <li><a href="#impact">Experience</a></li>
           <li><a href="#advisory">Advisory</a></li>
-          <li><a href="#collaborations">Collab</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
@@ -605,88 +702,82 @@
     <header class="h-card">
       <!-- Hero -->
       <section id="home" class="hero">
-        <div>
-          <h1 class="p-name">Santiago Montiu</h1>
-          <p class="p-job-title lead">CPTO for Scale-ups</p>
-          <p class="lead" style="font-size: 18px; margin-top: 8px;">Scaling Product, Technology & AI Execution</p>
-          <p class="p-summary">I help scale-ups grow by aligning product strategy, technology platforms, and pragmatic AI adoption to
-          deliver sustainable execution at scale. <a href="#ai-section" aria-label="Learn more about AI as an execution lever">Learn more about AI</a>.</p>
+        <div class="hero__content">
+          <p class="eyebrow p-name">Santiago Montiu</p>
+          <h1>Building what's next.</h1>
+          <p class="hero-domain">Business · Product · Technology · AI</p>
+          <p class="lead">I help organizations rethink how they build products, leverage technology and operate in an AI-driven world.</p>
+          <p class="p-summary">Combining entrepreneurial thinking, deep technical expertise and executive leadership to turn emerging capabilities into real business outcomes.</p>
           <p class="u-hidden"><a href="https://montiu.com" class="u-url"></a></p>
           <p class="u-hidden"><img src="https://montiu.com/img/santiago.montiu.torguet.jpg" class="u-photo" alt="Santiago Montiu"></p>
-        <div class="actions">
-          <a href="/assets/CTO_CV_EN.pdf" class="btn-primary" aria-label="Download Santiago Montiu's Executive CV">Download Executive CV</a>
-          <a href="mailto:montiu.torguet.santiago@gmail.com" class="btn-secondary u-email" aria-label="Send an email to Santiago Montiu">Get in touch</a>
+          <div class="actions">
+            <a href="/assets/CTO_CV_EN.pdf" class="btn-primary" aria-label="Download Santiago Montiu's Executive CV">Download Executive CV</a>
+            <a href="mailto:montiu.torguet.santiago@gmail.com" class="btn-secondary u-email" aria-label="Send an email to Santiago Montiu">Get in touch</a>
+          </div>
         </div>
-      </div>
     </section>
 
       <!-- Executive Summary -->
       <section id="summary">
         <div class="summary">
-          <h2>Executive Summary</h2>
-          <p>I am a CPTO with over 15 years of experience leading product and engineering organizations through growth,
-            transformation, and scale. I partner closely with founders and leadership teams to translate business strategy
-            into product direction, platform investments, and execution models that deliver measurable outcomes.</p>
-          <p>My experience spans fintech, adtech, enterprise SaaS, and regulated environments, combining technology strategy,
-            engineering excellence, security and compliance, and responsible AI adoption to build scalable, resilient, and
-            enterprise-ready products.</p>
+          <h2>Business perspective. Product imagination. Technical depth.</h2>
+          <p>I am an AI-native business and technology leader with 15+ years of experience across enterprise environments, startups and technology businesses. I partner with founders and leadership teams to identify opportunities enabled by emerging technology, translate business strategy into product innovation, and lead the teams and platforms that bring those products to market—from early-stage ventures to established organizations navigating digital and AI transformation.</p>
+          <p>My experience spans enterprise engineering at Sngular, including work with BBVA; building a fintech platform from zero to one at Sweep; scaling technology infrastructure at Vidoomy; and leading enterprise digital products at Aon. I connect product direction, technology strategy and execution with measurable commercial outcomes.</p>
         </div>
       </section>
     </header>
 
-    <!-- Impact -->
-    <section id="impact">
-      <h2>Where I've Made the Biggest Impact</h2>
-      <div class="cards">
-        <div class="card">
-          <h3 class="impact-card__title">
-            <img class="impact-wordmark" src="/img/impact-vidoomy.png" alt="Vidoomy" width="200" height="44">
-            <span>— Cost &amp; Scale</span>
-          </h3>
-          <div class="metric">75%</div>
-          <p>Infrastructure cost reduction</p>
-          <ul>
-            <li>Improved performance and reliability</li>
-            <li>Multi-region, high-throughput platform</li>
-            <li>DevOps & SRE operating model</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3 class="impact-card__title">
-            <img class="impact-wordmark" src="/img/impact-sweep.png" alt="Sweep" width="487" height="133">
-            <span>— Platform &amp; Product</span>
-          </h3>
-          <div class="metric">£1.5M</div>
-          <p>Raised and scaled fintech PaaS</p>
-          <ul>
-            <li>Unified multi-product platform</li>
-            <li>Enterprise-grade scalability</li>
-            <li>International expansion</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3 class="impact-card__title">
-            <img class="impact-wordmark" src="/img/impact-aon.svg" alt="Aon" width="95" height="36">
-            <span>— Enterprise Transformation</span>
-          </h3>
-          <div class="metric">+15%</div>
-          <p>Conversion improvement</p>
-          <ul>
-            <li>50% reduction in component complexity</li>
-            <li>Shared horizontal services</li>
-            <li>Improved delivery speed</li>
-          </ul>
-        </div>
-      </div>
+    <section id="perspective" class="perspective">
+      <p class="eyebrow">A point of view</p>
+      <h2>Scale capabilities, not headcount.</h2>
+      <blockquote class="perspective-quote">The next competitive advantage isn't how many people a company can hire. It's how much capability it can create.</blockquote>
+      <p>AI is changing the relationship between business growth, engineering capacity and organizational complexity. Sustainable advantage comes from thoughtfully combining people, AI agents, architecture, data, automation and processes—not from chasing smaller teams or headcount targets.</p>
     </section>
 
     <!-- AI Section -->
     <section id="ai-section">
       <div class="ai">
-        <h2>AI as an Execution Lever</h2>
-        <p>I approach AI as an execution multiplier, not a feature checklist. My focus is on applying AI where it
-          improves product experience, increases team leverage, and reduces operational cost — always grounded in strong
-          data foundations and measurable impact.</p>
+        <p class="eyebrow">From emerging capability to business value</p>
+        <h2>AI is changing how we build, what we build and how organizations work.</h2>
+        <p>I actively explore and apply AI across engineering, products, business processes and operating models. The goal is not to add AI everywhere, but to find where it creates useful, measurable capability.</p>
+        <div class="ai-grid">
+          <article class="card ai-card">
+            <h3>AI-native engineering</h3>
+            <p>Reworking software delivery around effective collaboration between engineers and AI systems.</p>
+            <ul>
+              <li>AI-assisted development and autonomous coding agents</li>
+              <li>Agent orchestration, automated testing and quality assurance</li>
+              <li>Human-AI collaboration and engineering workflows</li>
+            </ul>
+          </article>
+          <article class="card ai-card">
+            <h3>Intelligent products</h3>
+            <p>Turning AI capabilities into product experiences that are contextual, useful and dependable.</p>
+            <ul>
+              <li>LLM-powered applications and model orchestration</li>
+              <li>Retrieval-Augmented Generation (RAG) and vector databases</li>
+              <li>Agentic, context-aware and autonomous capabilities</li>
+            </ul>
+          </article>
+          <article class="card ai-card">
+            <h3>Business transformation</h3>
+            <p>Starting with business opportunities and process change—not technology for its own sake.</p>
+            <ul>
+              <li>Identify AI-enabled opportunities and new value</li>
+              <li>Improve operational efficiency and rethink software economics</li>
+              <li>Connect experiments to measurable business outcomes</li>
+            </ul>
+          </article>
+          <article class="card ai-card">
+            <h3>Organizational evolution</h3>
+            <p>Helping teams adapt their coordination, governance and ways of working as capabilities change.</p>
+            <ul>
+              <li>Human-AI operating models and AI-enabled teams</li>
+              <li>Organizational redesign and autonomous workflows</li>
+              <li>AI governance, evaluation and responsible adoption</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -722,6 +813,52 @@
         <p class="governance-conclusion">I integrate these considerations into technology strategy, architecture,
           engineering practices, and product development, helping organizations balance innovation, security, compliance,
           and operational efficiency.</p>
+      </div>
+    </section>
+
+    <!-- Impact -->
+    <section id="impact">
+      <h2>Where I've Made the Biggest Impact</h2>
+      <div class="cards">
+        <div class="card">
+          <h3 class="impact-card__title">
+            <img class="impact-wordmark" src="/img/impact-vidoomy.png" alt="Vidoomy" width="200" height="44">
+            <span>— Cost &amp; Scale</span>
+          </h3>
+          <div class="metric">75%</div>
+          <p>Infrastructure cost reduction</p>
+          <ul>
+            <li>Improved performance and reliability</li>
+            <li>Multi-region, high-throughput platform</li>
+            <li>DevOps &amp; SRE operating model</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="impact-card__title">
+            <img class="impact-wordmark" src="/img/impact-sweep.png" alt="Sweep" width="487" height="133">
+            <span>— Platform &amp; Product</span>
+          </h3>
+          <div class="metric">£1.5M</div>
+          <p>Raised and scaled fintech PaaS</p>
+          <ul>
+            <li>Unified multi-product platform</li>
+            <li>Enterprise-grade scalability</li>
+            <li>International expansion</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="impact-card__title">
+            <img class="impact-wordmark" src="/img/impact-aon.svg" alt="Aon" width="95" height="36">
+            <span>— Enterprise Transformation</span>
+          </h3>
+          <div class="metric">+15%</div>
+          <p>Conversion improvement</p>
+          <ul>
+            <li>50% reduction in component complexity</li>
+            <li>Shared horizontal services</li>
+            <li>Improved delivery speed</li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -773,8 +910,7 @@
     <!-- Advisory -->
     <section id="advisory">
       <h2>Advisory</h2>
-      <p>I work with selected companies as a strategic technology and product advisor, supporting leadership teams on
-        platform decisions, AI adoption, and execution at scale.</p>
+      <p>I partner with founders and leadership teams on product direction, technology strategy, platform decisions and AI adoption—from early-stage ventures to established organizations navigating transformation.</p>
       <div class="cards">
         <div class="card">
           <h3><a href="https://jobwinner.ai" target="_blank" rel="noopener noreferrer">Jobwinner.ai</a></h3>
@@ -825,13 +961,13 @@
 
     <!-- Principles -->
     <section id="principles" class="principles">
-      <h2>How I Operate as a CPTO</h2>
+      <h2>How I lead</h2>
       <ol>
-        <li><strong>01</strong> Business → Product → Technology alignment</li>
-        <li><strong>02</strong> Pragmatic, value-driven AI adoption</li>
-        <li><strong>03</strong> Autonomous, accountable teams</li>
-        <li><strong>04</strong> Platform leverage over heroics</li>
-        <li><strong>05</strong> Sustainable delivery at scale</li>
+        <li><strong>01</strong> Connect business, product, technology and AI</li>
+        <li><strong>02</strong> Start with real problems and measurable outcomes</li>
+        <li><strong>03</strong> Apply AI where it creates meaningful capability</li>
+        <li><strong>04</strong> Evolve teams and operating models as technology changes</li>
+        <li><strong>05</strong> Build platforms and systems that compound leverage</li>
         <li><strong>06</strong> Security, compliance &amp; responsible innovation</li>
       </ol>
     </section>
@@ -841,28 +977,45 @@
       <h2>Areas of Expertise</h2>
       <div class="expertise">
         <div>
-          <h3>Technology, Architecture & AI</h3>
+          <h3>Business &amp; Product Innovation</h3>
           <ul>
-            <li class="p-skill">Distributed systems & platforms</li>
-            <li class="p-skill">Multi-region cloud architecture</li>
-            <li class="p-skill">AI-enabled product capabilities</li>
-            <li class="p-skill">DevOps, SRE, observability</li>
+            <li class="p-skill">Business strategy translated into product direction</li>
+            <li class="p-skill">Technology-enabled business opportunities</li>
+            <li class="p-skill">Product innovation and commercial outcomes</li>
+            <li class="p-skill">Operational efficiency and software economics</li>
           </ul>
         </div>
         <div>
-          <h3>Product, Leadership & Organization</h3>
+          <h3>Technology &amp; Platforms</h3>
           <ul>
-            <li class="p-skill">Product–tech alignment</li>
-            <li class="p-skill">Engineering org design</li>
-            <li class="p-skill">Hiring, coaching, performance</li>
+            <li class="p-skill">Scalable platforms and distributed systems</li>
+            <li class="p-skill">Cloud architecture, DevOps and SRE</li>
+            <li class="p-skill">Technology strategy and architecture</li>
           </ul>
         </div>
         <div>
-          <h3>Business, Growth & Operations</h3>
+          <h3>AI &amp; Intelligent Systems</h3>
           <ul>
-            <li class="p-skill">Opex / Capex ownership</li>
-            <li class="p-skill">Vendor & partner management</li>
-            <li class="p-skill">OKRs, KPIs, transformation</li>
+            <li class="p-skill">AI-assisted software development</li>
+            <li class="p-skill">Autonomous agents and orchestration</li>
+            <li class="p-skill">LLM applications, RAG and vector databases</li>
+            <li class="p-skill">AI governance and evaluation</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Organizations &amp; Transformation</h3>
+          <ul>
+            <li class="p-skill">Engineering organization design</li>
+            <li class="p-skill">Human-AI operating models and autonomous workflows</li>
+            <li class="p-skill">Organizational change and transformation</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Leadership &amp; Team Evolution</h3>
+          <ul>
+            <li class="p-skill">Engineering leadership and team development</li>
+            <li class="p-skill">Coaching founders and technical leaders</li>
+            <li class="p-skill">Rethinking coordination and engineering management</li>
           </ul>
         </div>
         <div>
@@ -881,11 +1034,12 @@
 
     <!-- Experience -->
     <section id="experience" class="experience">
+      <h2>Building, scaling and transforming</h2>
       <ul>
-        <li class="h-card"><strong class="p-name">CTO</strong> at <span class="p-affiliation">Sweep (Fintech PaaS)</span></li>
-        <li class="h-card"><strong class="p-name">CTO</strong> at <span class="p-affiliation">Vidoomy (Adtech)</span></li>
-        <li class="h-card"><strong class="p-name">Tech Lead</strong> at <span class="p-affiliation">Aon (Insurance)</span></li>
-        <li class="h-card"><strong class="p-name">Engineering Manager</strong> at <span class="p-affiliation">Sngular (Consulting Software)</span></li>
+        <li><strong>CTO at Sweep</strong> — Built a fintech expense-management platform from zero to one, including Open Banking / PSD2 payment capabilities.</li>
+        <li><strong>CTO at Vidoomy</strong> — Built and scaled technology infrastructure and platforms in adtech.</li>
+        <li><strong>Tech Lead at Aon</strong> — Led work on enterprise digital products, frontend architecture, performance, security and engineering processes.</li>
+        <li><strong>Engineering Manager at Sngular</strong> — Enterprise engineering and software delivery, including work with BBVA.</li>
       </ul>
       <p><a href="/assets/CTO_CV_EN.pdf" aria-label="View and download Santiago Montiu's full CV">View full experience → Download CV</a></p>
     </section>
@@ -893,7 +1047,7 @@
     <!-- Contact -->
     <footer id="contact" class="contact">
       <h2>Let's Talk</h2>
-      <p>If you're looking for a CPTO to scale product, technology, and AI capabilities, I'd be happy to connect.</p>
+      <p>If you're building a product, transforming a technology organization or exploring AI-enabled opportunities, I'd be happy to connect.</p>
       <div class="actions" style="justify-content: center;">
         <a href="mailto:montiu.torguet.santiago@gmail.com" class="btn-primary" aria-label="Send an email to Santiago Montiu">Get in touch</a>
       </div>
